@@ -54,9 +54,9 @@ Pawn            🕓 2h50m  🌕🌚🌑🌑🌑🌑🌑🌑🌑🌑🌑🌑🌑
 <!-- steam-box start -->
 🎮 Recently played Steam games
 ```text
-🎮 SteamVR                          🕘 6012 hrs 26 mins
-🎮 OVR Advanced Settings            🕘 3965 hrs 46 mins
-🎮 VRChat                           🕘 4273 hrs 51 mins
+🎮 SteamVR                          🕘 6014 hrs 27 mins
+🎮 OVR Advanced Settings            🕘 3967 hrs 47 mins
+🎮 VRChat                           🕘 4275 hrs 52 mins
 🎮 Blender                          🕘 272 hrs 57 mins
 🎮 Phantom Blade Zero               🕘 54 hrs 32 mins
 ```
