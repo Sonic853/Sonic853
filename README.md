@@ -54,11 +54,11 @@ Pawn            🕓 2h50m  🌕🌚🌑🌑🌑🌑🌑🌑🌑🌑🌑🌑🌑
 <!-- steam-box start -->
 🎮 Recently played Steam games
 ```text
-🎮 VRChat                           🕘 4283 hrs 40 mins
-🎮 SteamVR                          🕘 6018 hrs 35 mins
-🎮 OVR Advanced Settings            🕘 3971 hrs 54 mins
+🎮 VRChat                           🕘 4284 hrs 28 mins
+🎮 SteamVR                          🕘 6020 hrs 28 mins
+🎮 OVR Advanced Settings            🕘 3973 hrs 46 mins
 🎮 Blender                          🕘 272 hrs 57 mins
-🎮 Phantom Blade Zero               🕘 54 hrs 32 mins
+🎮 RhythmArc Playtest               🕘 5 hrs 23 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
