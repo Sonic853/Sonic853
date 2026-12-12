@@ -54,9 +54,9 @@ Pawn            🕓 2h50m  🌕🌚🌑🌑🌑🌑🌑🌑🌑🌑🌑🌑🌑
 <!-- steam-box start -->
 🎮 Recently played Steam games
 ```text
-🎮 VRChat                           🕘 4299 hrs 54 mins
-🎮 SteamVR                          🕘 6035 hrs 3 mins
-🎮 OVR Advanced Settings            🕘 3988 hrs 11 mins
+🎮 VRChat                           🕘 4302 hrs 48 mins
+🎮 SteamVR                          🕘 6038 hrs 6 mins
+🎮 OVR Advanced Settings            🕘 3991 hrs 14 mins
 🎮 RhythmArc Playtest               🕘 10 hrs 15 mins
 🎮 Millennium Dream                 🕘 4 hrs 28 mins
 ```
