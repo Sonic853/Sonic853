@@ -54,9 +54,9 @@ Pawn            🕓 2h50m  🌕🌚🌑🌑🌑🌑🌑🌑🌑🌑🌑🌑🌑
 <!-- steam-box start -->
 🎮 Recently played Steam games
 ```text
-🎮 VRChat                           🕘 4341 hrs 17 mins
-🎮 SteamVR                          🕘 6072 hrs 4 mins
-🎮 OVR Advanced Settings            🕘 4025 hrs 7 mins
+🎮 VRChat                           🕘 4345 hrs 24 mins
+🎮 SteamVR                          🕘 6076 hrs 41 mins
+🎮 OVR Advanced Settings            🕘 4029 hrs 44 mins
 🎮 PUKEY GODDESS SHOT TRICK         🕘 1 hrs 0 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
