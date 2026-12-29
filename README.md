@@ -54,10 +54,10 @@ Pawn            🕓 2h50m  🌕🌚🌑🌑🌑🌑🌑🌑🌑🌑🌑🌑🌑
 <!-- steam-box start -->
 🎮 Recently played Steam games
 ```text
-🎮 SteamVR                          🕘 6140 hrs 9 mins
-🎮 OVR Advanced Settings            🕘 4093 hrs 10 mins
-🎮 VRChat                           🕘 4387 hrs 55 mins
-🎮 VRCFaceTracking                  🕘 15 hrs 34 mins
+🎮 SteamVR                          🕘 6147 hrs 6 mins
+🎮 OVR Advanced Settings            🕘 4100 hrs 6 mins
+🎮 VRChat                           🕘 4392 hrs 16 mins
+🎮 VRCFaceTracking                  🕘 21 hrs 15 mins
 🎮 雀魂麻将(MahjongSoul)            🕘 2 hrs 35 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
